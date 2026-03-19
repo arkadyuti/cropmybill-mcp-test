@@ -1,0 +1,17 @@
+{
+  "name": "cropmybill",
+  "version": "1.0.0",
+  "description": "CropMyBill - Bill cropping service",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js"
+  },
+  "keywords": [],
+  "license": "ISC",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.27.1",
+    "express": "^4.21.0",
+    "zod": "^4.3.6"
+  }
+}
